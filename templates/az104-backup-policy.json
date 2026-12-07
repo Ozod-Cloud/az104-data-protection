@@ -1,0 +1,49 @@
+{
+  "eTag": null,
+  "id": "/subscriptions/b2dfcbbe-4a65-4df1-bf88-4f26777108d1/resourceGroups/az104-rg-region1/providers/Microsoft.RecoveryServices/vaults/az104-rsv-region1/backupPolicies/DefaultPolicy",
+  "location": null,
+  "name": "az104-backup",
+  "properties": {
+    "backupManagementType": "AzureIaasVM",
+    "instantRpDetails": {
+      "azureBackupRgNamePrefix": null,
+      "azureBackupRgNameSuffix": null
+    },
+    "instantRpRetentionRangeInDays": 2,
+    "policyType": "V1",
+    "protectedItemsCount": 0,
+    "resourceGuardOperationRequests": null,
+    "retentionPolicy": {
+      "dailySchedule": {
+        "retentionDuration": {
+          "count": 30,
+          "durationType": "Days"
+        },
+        "retentionTimes": [
+          "2026-01-01T00:00:00+00:00"
+        ]
+      },
+      "monthlySchedule": null,
+      "retentionPolicyType": "LongTermRetentionPolicy",
+      "weeklySchedule": null,
+      "yearlySchedule": null
+    },
+    "schedulePolicy": {
+      "hourlySchedule": null,
+      "schedulePolicyType": "SimpleSchedulePolicy",
+      "scheduleRunDays": null,
+      "scheduleRunFrequency": "Daily",
+      "scheduleRunTimes": [
+        "2026-01-01T00:00:00+00:00"
+      ],
+      "scheduleWeeklyFrequency": 0
+    },
+    "snapshotConsistencyType": null,
+    "tieringPolicy": null,
+    "timeZone": "Eastern Standard Time"
+  },
+  "resourceGroup": "az104-rg-region1",
+  "systemData": null,
+  "tags": null,
+  "type": "Microsoft.RecoveryServices/vaults/backupPolicies"
+}
